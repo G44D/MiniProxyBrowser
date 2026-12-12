@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MiniProxyBrowser</string>
+    <string name="url_hint">Search or enter URL…</string>
+    <string name="tz_system_short">SYS</string>
+
+    <string name="nav_back">Back</string>
+    <string name="nav_forward">Forward</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_proxy">Proxy</string>
+    <string name="nav_reset">Reset</string>
+
+    <string name="modal_title">Proxy &amp; Timezone Settings</string>
+    <string name="proxy_input_label">Dedicated Proxy URL</string>
+    <string name="proxy_input_hint">http://user:pass@host:port or socks5://…</string>
+    <string name="proxy_formats_helper">Supports http:// and socks5:// with optional user:pass@</string>
+    <string name="btn_test_ip">Test and check IP</string>
+    <string name="btn_apply">Apply &amp; Connect</string>
+    <string name="btn_disable_proxy">Disable Proxy</string>
+
+    <string name="timezone_section_title">Custom Time Zone (IANA)</string>
+    <string name="timezone_input_label">IANA Timezone ID</string>
+    <string name="timezone_input_hint">e.g. Asia/Tokyo, America/New_York</string>
+    <string name="btn_apply_tz">Apply Timezone</string>
+
+    <string name="reset_dialog_title">Reset Browser?</string>
+    <string name="reset_dialog_message">This will permanently clear all cookies, WebStorage, cache, history, form data, and app_webview data, then reload a clean Speed Dial.</string>
+    <string name="reset_confirm">Reset Now</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="ua_desktop">Desktop UA enabled</string>
+    <string name="ua_mobile">Mobile UA enabled</string>
+    <string name="download_started">Downloading %1$s…</string>
+    <string name="download_failed">Unable to start download</string>
+</resources>
