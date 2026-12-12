@@ -12,7 +12,7 @@
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.MiniProxy.BottomSheet</item>
     </style>
 
-    <style name="ThemeOverlay.MiniProxy.BottomSheet" parent="ThemeOverlay.Material3.Dark.BottomSheetDialog">
+    <style name="ThemeOverlay.MiniProxy.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
         <item name="bottomSheetStyle">@style/Widget.MiniProxy.BottomSheet</item>
     </style>
 
